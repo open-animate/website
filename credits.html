@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Credits · Open Animate</title>
+<meta name="description" content="The open-source projects Open Animate is built on, and their licences.">
+<meta name="theme-color" content="#0f131b">
+<link rel="icon" href="assets/logo-mark.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/site.css">
+<script src="js/site.js" defer></script>
+</head>
+<body class="page-privacy">
+<div class="page">
+<img class="sq sq-left" src="assets/sq-left.svg" alt="">
+<img class="sq sq-right" src="assets/sq-right.svg" alt="">
+<img class="sq sq-phone" src="assets/sq-phone.svg" alt="">
+<header class="nav">
+  <a class="brand" href="index.html" aria-label="Open Animate home"><img class="mark" src="assets/logo-mark.svg" alt=""><img class="name" src="assets/wordmark-small.svg" alt=""></a>
+  <button class="menu-button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-right">
+    <nav class="nav-links" aria-label="Main">
+      <a href="index.html#features">Features</a>
+      <a href="support.html">Support</a>
+      <a href="support.html#learn">Docs</a>
+      <a href="https://github.com/open-animate">GitHub</a>
+    </nav>
+    <div class="socials">
+      <a class="social" href="https://www.youtube.com/@openanimate" aria-label="YouTube"><img src="assets/youtube.svg" alt=""></a>
+      <a class="social" href="https://www.tiktok.com/@openanimate" aria-label="TikTok"><img src="assets/tiktok.svg" alt=""></a>
+      <a class="social" style="color:var(--discord)" data-link="discord" href="https://discord.gg/hTf7YXCNN" aria-label="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M19.6 5.3A16.6 16.6 0 0 0 15.5 4l-.5 1a15.4 15.4 0 0 0-6 0l-.5-1a16.6 16.6 0 0 0-4.1 1.3C1.8 9.2 1.1 13 1.4 16.8a16.7 16.7 0 0 0 5 2.5l1.1-1.7a10.8 10.8 0 0 1-1.7-.8l.4-.3a11.9 11.9 0 0 0 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.4-.7-8.2-2.9-11.5zM8.7 14.5c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg></a>
+    </div>
+    <a class="btn btn-green btn-small" href="releases.html">Download</a>
+  </div>
+</header>
+<main>
+  <section class="page-hero">
+    <h1>Credits</h1>
+    <p>Open Animate is built on the work of many open-source projects. Thank you to all of them.</p>
+  </section>
+  <div class="narrow stack" style="gap:16px">
+    <section class="card credits-blender" id="blender"><div class="body">
+      <h2>Blender</h2>
+      <p>Open Animate's interface and editing habits follow Blender's.</p>
+      <p>Parts of its code are ported from Blender (GPL-2.0-or-later).</p>
+      <p>Many of its icons are Blender's, some changed (CC BY-SA 4.0).</p>
+      <p>© Blender Foundation and contributors. Open Animate isn't affiliated with or endorsed by the Blender Foundation.</p>
+      <a class="link-arrow" href="https://www.blender.org">blender.org</a>
+    </div></section>
+    <article class="card legal">
+      <!-- Keep in step with the third-party notices file shipped with the app. -->
+      <section><h2>Libraries in the app</h2><p>Open Animate uses these open-source libraries. Each keeps its own licence.</p><div class="lib-table"><div class="lib-row"><b>Dear ImGui</b><span class="use">The interface</span><span class="lic">MIT</span></div><div class="lib-row"><b>SDL3</b><span class="use">Windows, input and sound</span><span class="lic">zlib</span></div><div class="lib-row"><b>Python</b><span class="use">Scripting and the Python API</span><span class="lic">PSF License</span></div><div class="lib-row"><b>pybind11</b><span class="use">Connects the app to Python</span><span class="lic">BSD-3-Clause</span></div><div class="lib-row"><b>Clipper2</b><span class="use">Cutting and joining shapes</span><span class="lic">BSL-1.0</span></div><div class="lib-row"><b>earcut.hpp</b><span class="use">Filling shapes</span><span class="lic">ISC</span></div><div class="lib-row"><b>NanoSVG</b><span class="use">Drawing the icons</span><span class="lic">zlib</span></div><div class="lib-row"><b>miniz</b><span class="use">Saving and opening .oanim files</span><span class="lic">MIT</span></div><div class="lib-row"><b>nlohmann/json</b><span class="use">Reading and writing settings and files</span><span class="lic">MIT</span></div><div class="lib-row"><b>QR Code generator</b><span class="use">The Draw on iPad pairing code</span><span class="lic">MIT</span></div><div class="lib-row"><b>Emscripten</b><span class="use">The drawing engine on the iPad page</span><span class="lic">MIT</span></div></div></section>
+      <section><h2>Fonts</h2><div class="lib-table"><div class="lib-row"><b>Inter</b><span class="use">The app's interface text</span><span class="lic">SIL OFL 1.1</span></div><div class="lib-row"><b>Fredoka</b><span class="use">Headings on this website</span><span class="lic">SIL OFL 1.1</span></div><div class="lib-row"><b>Nunito</b><span class="use">Text on this website</span><span class="lic">SIL OFL 1.1</span></div></div></section>
+      <section><h2>Open Animate's licence</h2><p>Open Animate is free software under the GPL-3.0-or-later. You can use it for anything, including paid work, and the source code is public. The full licence texts and copyright notices for everything above come with the download and are on GitHub.</p><p style="margin-top:10px"><a class="link-arrow" href="https://github.com/open-animate/open-animate">Full notices on GitHub</a></p></section>
+      <section><h2>Something missing?</h2><p>If your work is in Open Animate and isn't credited here, please say so through the <a href="report.html">report form</a> and it'll be fixed.</p></section>
+      <p class="dim" style="font-size:14px">Last updated: March 2027</p>
+    </article>
+  </div>
+</main>
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="index.html"><img class="mark" src="assets/logo-mark.svg" alt=""><img class="name" src="assets/wordmark-small.svg" alt="Open Animate"></a>
+      <p class="tagline">Free and open source  ·  Made for artists</p>
+    </div>
+    <nav class="footer-cols" aria-label="Footer">
+      <div><p class="footer-head">Get it</p>
+        <a href="index.html#download">Download</a>
+        <a href="releases.html">Releases</a>
+      </div>
+      <div><p class="footer-head">Help</p>
+        <a href="support.html#learn">Docs</a>
+        <a href="support.html">Support</a>
+      </div>
+      <div><p class="footer-head">Community</p>
+        <a data-link="discord" href="https://discord.gg/hTf7YXCNN">Discord</a>
+        <a href="https://www.youtube.com/@openanimate">YouTube</a>
+        <a href="https://www.tiktok.com/@openanimate">TikTok</a>
+        <a href="https://github.com/open-animate">GitHub</a>
+      </div>
+      <div><p class="footer-head">About</p>
+        <a href="privacy.html">Privacy</a>
+        <a href="credits.html">Credits</a>
+      </div>
+    </nav>
+  </div>
+  <p class="credit-line">Open Animate is an independent project, not affiliated with or endorsed by the Blender Foundation. Its interface follows Blender's, and parts of its code and many of its icons come from Blender, under the GPL and CC BY-SA 4.0. Blender is a trademark of the Blender Foundation.</p>
+</footer>
+</div>
+</body>
+</html>
