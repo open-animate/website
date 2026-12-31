@@ -241,10 +241,16 @@ if (releaseList) {
       const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
       const date = (d) => new Date(d).toLocaleDateString(undefined, { month: "long", year: "numeric" });
       const assets = (r) => r.assets.map((a) => `<a class="btn btn-dark btn-small btn-square" href="${esc(a.browser_download_url)}">${esc(a.name)}</a>`).join("");
+      // The notes' first paragraph as plain text: GitHub's formatting isn't shown here, so its marks are taken off.
+      const intro = (body) => {
+        const first = String(body || "").replace(/\r/g, "").replace(/<[^>]*>/g, "").split(/\n\s*\n/)
+          .map((s) => s.trim()).find((s) => s && !/^(#|[-*] |\d+\. |```|---)/.test(s));
+        return (first || "").replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/\*\*|`/g, "").replace(/\s+/g, " ");
+      };
       const older = list.slice(1).map((r) => `
         <details><summary><span class="v">${esc(r.tag_name)}${r.prerelease ? ' <span class="tag tag-beta">Beta</span>' : ""}</span>
         <span class="date dim">${date(r.published_at)}</span><span class="sum muted">${esc(r.name || "")}</span></summary>
-        <div class="body"><p>${esc(r.body || "").slice(0, 600)}</p><div class="downloads">${assets(r)}</div></div></details>`).join("");
+        <div class="body"><p>${esc(intro(r.body))}</p><div class="downloads">${assets(r)}</div><a class="link-arrow" href="${esc(r.html_url)}">Full notes on GitHub</a></div></details>`).join("");
       const olderBox = releaseList.querySelector("[data-older]");
       if (older && olderBox) olderBox.innerHTML = older;
     })
