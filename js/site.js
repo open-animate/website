@@ -2,7 +2,7 @@
 // Links and settings live in SITE below.
 
 const SITE = {
-  version: "0.1.0",
+  version: "0.2.0",
   // GitHub repository that holds the releases (owner/name).
   repo: "open-animate/open-animate",
   // Stable file names attached to every GitHub release, so these links never change.
