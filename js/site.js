@@ -240,7 +240,12 @@ if (releaseList) {
       if (!Array.isArray(list) || !list.length) return;
       const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
       const date = (d) => new Date(d).toLocaleDateString(undefined, { month: "long", year: "numeric" });
-      const assets = (r) => r.assets.map((a) => `<a class="btn btn-dark btn-small btn-square" href="${esc(a.browser_download_url)}">${esc(a.name)}</a>`).join("");
+      // One button for each system, as the latest version has; the checksums are on GitHub.
+      const systems = [["windows", "Windows"], ["mac", "Mac"], ["linux", "Linux"]];
+      const assets = (r) => systems.map(([os, name]) => {
+        const a = r.assets.find((x) => x.name === SITE.files[os]);
+        return a ? `<a class="btn btn-dark btn-small btn-square" href="${esc(a.browser_download_url)}"><span class="visually-hidden">Download ${esc(r.tag_name)} for </span>${name}</a>` : "";
+      }).join("");
       // The notes' first paragraph as plain text: GitHub's formatting isn't shown here, so its marks are taken off.
       const intro = (body) => {
         const first = String(body || "").replace(/\r/g, "").replace(/<[^>]*>/g, "").split(/\n\s*\n/)
