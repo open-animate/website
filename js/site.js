@@ -253,8 +253,8 @@ if (releaseList) {
         return (first || "").replace(/!?\[([^\]]*)\]\([^)]*\)/g, "$1").replace(/\*\*|`/g, "").replace(/\s+/g, " ");
       };
       const older = list.slice(1).map((r) => `
-        <details><summary><span class="v">${esc(r.tag_name)}${r.prerelease ? ' <span class="tag tag-beta">Beta</span>' : ""}</span>
-        <span class="date dim">${date(r.published_at)}</span><span class="sum muted">${esc(r.name || "")}</span></summary>
+        <details><summary><span class="v">Version ${esc((r.name || r.tag_name).replace(/^(Open Animate |v)/, ""))}</span>
+        <span class="date dim">${date(r.published_at)}</span></summary>
         <div class="body"><p>${esc(intro(r.body))}</p><div class="downloads">${assets(r)}</div><a class="link-arrow" href="${esc(r.html_url)}">Full notes on GitHub</a></div></details>`).join("");
       const olderBox = releaseList.querySelector("[data-older]");
       if (older && olderBox) olderBox.innerHTML = older;
