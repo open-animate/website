@@ -1,0 +1,65 @@
+/* The home page's snowman (snowman.js), in the .shot frame. */
+.rig { position: relative; background: #7cd6fd; }
+.rig canvas, .rig .rig-bones { position: absolute; inset: 0; width: 100%; height: 100%; }
+.rig canvas { opacity: 0; }
+.rig.ready canvas { opacity: 1; }
+.rig.ready .rig-still { visibility: hidden; }
+/* The pictures shown where it can't be drawn live, laid over the still one and placed as it is. */
+.rig .rig-light { opacity: 1; object-fit: cover; pointer-events: none; }
+
+/* Bones in the app's own colours: grey, orange while held. */
+.rig-bones { opacity: 0; transition: opacity .2s; touch-action: pan-y; user-select: none; }
+.rig.posing .rig-bones { opacity: 1; }
+.rig-bone { cursor: grab; touch-action: none; }
+.rig-bone.held { cursor: grabbing; }
+.rig-hit { fill: transparent; stroke: transparent; stroke-width: 26; stroke-linecap: round; }
+.rig-shape { fill: rgba(154, 154, 154, .75); stroke: #101010; stroke-width: 1.4; stroke-linejoin: round; }
+.rig-dots { fill: #101010; }
+.rig-tip-hit { fill: transparent; }
+.rig-tip { fill: #101010; stroke: #101010; }
+.rig-end:hover .rig-tip { fill: #ff8c00; }
+.rig-bone:hover .rig-shape { fill: #ff8c00; }
+.rig-bone.held .rig-shape { fill: #ffc050; }
+/* The line that bends the mouth. */
+.rig-warp { cursor: grab; touch-action: none; }
+.rig-warp.held { cursor: grabbing; }
+.rig-warp .rig-hit { fill: none; }
+.rig-line { fill: none; stroke: #2f7fe0; stroke-width: 3; stroke-linecap: round; }
+.rig-point { fill: #fff; stroke: #2f7fe0; stroke-width: 3; }
+.rig-warp:hover .rig-line { stroke: #ff8c00; }
+.rig-warp:hover .rig-point, .rig-warp.held .rig-point { fill: #ff8c00; }
+.rig-box { fill: rgba(0, 0, 0, .16); stroke: #101010; stroke-width: 1.4; pointer-events: none; }
+.rig-cross { stroke: rgba(255, 255, 255, .45); pointer-events: none; }
+
+.rig.ready:not(.posing) { cursor: pointer; }
+.rig:not(.posing) .rig-bones, .rig:not(.posing) .rig-bone, .rig:not(.posing) .rig-warp { pointer-events: none; }
+
+.rig-hint { position: absolute; left: 0; right: 0; top: 20px; text-align: center; color: #1d2b33; font-size: 18px; font-weight: 700; opacity: 0; transition: opacity .2s; pointer-events: none; }
+.rig.posing:not(.used) .rig-hint { opacity: 1; }
+
+.rig-buttons { position: absolute; left: 16px; bottom: 16px; display: flex; gap: 8px; opacity: 0; }
+.rig.ready .rig-buttons { opacity: 1; }
+.rig-buttons button { padding: 8px 14px; border: 0; border-radius: 10px; background: var(--card); color: var(--text); font-size: 15px; font-weight: 700; cursor: pointer; }
+.rig-buttons button:hover { background: var(--raised); }
+
+/* Under the frame. Its second line only once the snowman can be moved, with its room kept. */
+.rig-caption { margin: 18px auto 0; padding: 0 24px; text-align: center; font-size: 16px; color: var(--muted); text-wrap: balance; }
+.rig-try { display: block; visibility: hidden; }
+.rig.ready + .rig-caption .rig-try { visibility: visible; }
+.rig-touch { display: none; }
+@media (hover: none) {
+  .rig-mouse { display: none; }
+  .rig-touch { display: inline; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .rig-bones, .rig-hint { transition: none; }
+}
+
+@media (max-width: 760px) {
+  .rig { aspect-ratio: 5 / 4; }
+  .rig .rig-still { position: absolute; left: calc(50% - 22% / 2.1); top: calc(50% - 9% * 1.25 / 2.1); width: calc(200% * 16 / 9 / 2.1); height: auto; max-width: none; transform: translate(-50%, -50%); }
+  .rig-hint { display: none; }
+  .rig-buttons { left: 12px; top: 12px; bottom: auto; }
+  .rig-buttons button { padding: 7px 12px; font-size: 13px; }
+}

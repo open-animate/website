@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Run without the window · Python docs · Open Animate</title>
+<meta name="description" content="Change or check many files from the command line.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open Animate">
+<meta property="og:title" content="Run without the window · Python docs · Open Animate">
+<meta property="og:description" content="Change or check many files from the command line.">
+<meta property="og:url" content="https://openanimate.org/python/command-line.html">
+<meta property="og:image" content="https://openanimate.org/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f131b">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="python.css">
+<script src="../js/site.js" defer></script>
+<script src="python.js" defer></script>
+</head>
+<body class="page-python">
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+<header class="nav">
+  <a class="brand" href="../index.html" aria-label="Open Animate home"><img class="mark" src="../assets/logo-mark.svg" alt=""><img class="name" src="../assets/wordmark-small.svg" alt=""></a>
+  <button class="menu-button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-right">
+    <nav class="nav-links" aria-label="Main">
+      <a href="../index.html#features">Features</a>
+      <a href="../support.html">Support</a>
+      <a href="index.html" aria-current="page">Docs</a>
+      <a href="https://github.com/open-animate">GitHub</a>
+    </nav>
+    <div class="socials">
+      <a class="social" href="https://www.youtube.com/@openanimate" aria-label="YouTube"><img src="../assets/youtube.svg" alt=""></a>
+      <a class="social" href="https://www.tiktok.com/@openanimate" aria-label="TikTok"><img src="../assets/tiktok.svg" alt=""></a>
+      <a class="social" style="color:var(--discord)" data-needs="discord" data-link="discord" href="https://discord.gg/hTf7YXCNN" aria-label="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M19.6 5.3A16.6 16.6 0 0 0 15.5 4l-.5 1a15.4 15.4 0 0 0-6 0l-.5-1a16.6 16.6 0 0 0-4.1 1.3C1.8 9.2 1.1 13 1.4 16.8a16.7 16.7 0 0 0 5 2.5l1.1-1.7a10.8 10.8 0 0 1-1.7-.8l.4-.3a11.9 11.9 0 0 0 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.4-.7-8.2-2.9-11.5zM8.7 14.5c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg></a>
+    </div>
+    <a class="btn btn-green btn-small" href="../releases.html">Download</a>
+  </div>
+</header>
+<div class="bar"><a class="title" href="index.html">Python docs</a><button class="search" type="button" data-search><svg viewBox="0 0 18 18" fill="none" stroke="#9aa3b5" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12.2 12.2 16 16"/></svg><span>Search the docs</span><kbd>Ctrl K</kbd></button><span class="version" title="For this version of Open Animate">Version 0.1</span></div>
+<main class="three" id="main"><details class="side" open><summary><span>Run without the window</span><svg viewBox="0 0 12 12" fill="none" stroke="#9aa3b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><nav class="groups" aria-label="Python docs"><div class="grp"><div class="head">Guides</div><a href="first-script.html"><span>Run your first script</span></a><a href="operators.html"><span>Write an operator</span></a><a href="shortcuts.html"><span>Add a shortcut</span></a><a href="layers.html"><span>Make and animate layers</span></a><a href="drawings.html"><span>Edit drawings and shapes</span></a><a href="command-line.html" aria-current="page"><span>Run without the window</span></a></div><div class="grp"><div class="head">Reference</div><a href="context.html"><span>oanim.context</span></a><a href="data.html"><span>oanim.data</span></a><a href="ops.html"><span>oanim.ops</span><span class=n>604</span></a><a href="types.html"><span>oanim.types</span></a><a href="utils.html"><span>oanim.utils</span></a><a href="keymap.html"><span>oanim.keymap</span></a><a href="assets.html"><span>oanim.assets</span></a><a href="media.html"><span>oanim.media</span></a></div><div class="grp"><div class="head">More</div><a href="blender.html"><span>Coming from Blender</span></a><a href="changes.html"><span>What changed in 0.1</span></a></div></nav></details><article class="art"><div class="crumb"><a href="index.html">Guides</a><span>/</span><b>Run without the window</b></div><h1>Run without the window</h1><p class="lead">Open Animate can run a script with no window. Use it to change, check or export many files in one go.</p>
+<h2 id="run-a-script">Run a script</h2>
+<div class="code"><div class="top"><span>Command Prompt</span><button class="copy" type="button"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="4.5" width="8" height="8" rx="2"/><path d="M9.5 1.5h-6a2 2 0 0 0-2 2v6"/></svg><span>Copy</span></button></div><pre tabindex="0"><code>cd "%LOCALAPPDATA%\Programs\Open Animate\Open Animate 0.1"
+OpenAnimate.exe --background --python C:\scripts\export_frames.py</code></pre></div>
+<p>That is where the installer puts it. If yours is somewhere else, go to that folder instead.</p>
+<div class="tbl"><div class="tr two h"><span>Option</span><span>What it does</span></div><div class="tr two"><code>--background</code><span>Run without a window, and close when the script ends. <code>-b</code> for short.</span></div><div class="tr two"><code>--python FILE</code><span>Run a Python script. Give it again to run more than one. <code>-P</code> for short.</span></div><div class="tr two"><code>--python-expr CODE</code><span>Run a line of Python.</span></div><div class="tr two"><code>walk.oanim</code><span>Open this file first.</span></div></div>
+<h2 id="export-every-file-in-a-folder">Export every file in a folder</h2>
+<div class="code"><div class="top"><span>export_frames.py</span><button class="copy" type="button"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="4.5" width="8" height="8" rx="2"/><path d="M9.5 1.5h-6a2 2 0 0 0-2 2v6"/></svg><span>Copy</span></button></div><pre tabindex="0"><code><span class="k">import</span> pathlib
+<span class="k">import</span> oanim
+
+folder = pathlib.<span class="f">Path</span>(<span class="s">"C:/animation"</span>)
+<span class="k">for</span> file <span class="k">in</span> folder.<span class="f">glob</span>(<span class="s">"*.oanim"</span>):
+    oanim.ops.wm.<span class="f">open_mainfile</span>(filepath=<span class="f">str</span>(file))
+    oanim.data.document.frame_current = <span class="u">1</span>
+    oanim.ops.export.<span class="f">svg</span>(filepath=<span class="f">str</span>(file.<span class="f">with_suffix</span>(<span class="s">".svg"</span>)))
+    <span class="f">print</span>(<span class="s">"Exported"</span>, file.name)</code></pre></div>
+<h2 id="change-a-setting-everywhere">Change a setting everywhere</h2>
+<div class="code"><div class="top"><span>set_frame_rate.py</span><button class="copy" type="button"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="4.5" width="8" height="8" rx="2"/><path d="M9.5 1.5h-6a2 2 0 0 0-2 2v6"/></svg><span>Copy</span></button></div><pre tabindex="0"><code><span class="k">import</span> pathlib
+<span class="k">import</span> oanim
+
+<span class="k">for</span> file <span class="k">in</span> pathlib.<span class="f">Path</span>(<span class="s">"C:/animation"</span>).<span class="f">glob</span>(<span class="s">"*.oanim"</span>):
+    oanim.ops.wm.<span class="f">open_mainfile</span>(filepath=<span class="f">str</span>(file))
+    oanim.data.document.fps = <span class="u">24</span>
+    oanim.ops.wm.<span class="f">save_mainfile</span>()</code></pre></div>
+<div class="note"><p><b>Try it on copies first.</b> Saving replaces the files, and there is no undo once they are saved.</p></div>
+<h2 id="stop-on-a-mistake">Stop on a mistake</h2>
+<p>If a script raises an error, Open Animate exits with code 1, so another program can tell. An operator that can't do its work returns <code>{'CANCELLED'}</code> and the script goes on, so check for it where it matters:</p>
+<div class="code"><div class="top"><span>check.py</span><button class="copy" type="button"><svg viewBox="0 0 14 14" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><rect x="4.5" y="4.5" width="8" height="8" rx="2"/><path d="M9.5 1.5h-6a2 2 0 0 0-2 2v6"/></svg><span>Copy</span></button></div><pre tabindex="0"><code><span class="k">import</span> oanim
+
+path = <span class="s">"C:/animation/walk.oanim"</span>
+<span class="k">if</span> oanim.ops.wm.<span class="f">open_mainfile</span>(filepath=path) != {<span class="s">'FINISHED'</span>}:
+    <span class="k">raise</span> <span class="f">SystemExit</span>(<span class="s">f"Couldn't open {path}"</span>)</code></pre></div>
+<p>Rendering to video or pictures needs the window, as it draws with your graphics card. SVG and PDF don't.</p><div class="next"><a class="card" href="drawings.html"><span>Previous</span><b>Edit drawings and shapes</b></a></div></article><nav class="toc" aria-label="On this page"><div class="head">On this page</div><a href="#run-a-script">Run a script</a><a href="#export-every-file-in-a-folder">Export every file in a folder</a><a href="#change-a-setting-everywhere">Change a setting everywhere</a><a href="#stop-on-a-mistake">Stop on a mistake</a></nav></main>
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="../index.html"><img class="mark" src="../assets/logo-mark.svg" alt=""><img class="name" src="../assets/wordmark-small.svg" alt="Open Animate"></a>
+      <p class="tagline">Free and open source  ·  Made for artists</p>
+    </div>
+    <nav class="footer-cols" aria-label="Footer">
+      <div><p class="footer-head">Get it</p>
+        <a href="../index.html#download">Download</a>
+        <a href="../releases.html">Releases</a>
+      </div>
+      <div><p class="footer-head">Help</p>
+        <a href="index.html">Docs</a>
+        <a href="../support.html">Support</a>
+      </div>
+      <div><p class="footer-head">Community</p>
+        <a data-needs="discord" data-link="discord" href="https://discord.gg/hTf7YXCNN">Discord</a>
+        <a href="https://www.youtube.com/@openanimate">YouTube</a>
+        <a href="https://www.tiktok.com/@openanimate">TikTok</a>
+        <a href="https://github.com/open-animate">GitHub</a>
+      </div>
+      <div><p class="footer-head">About</p>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Credits</a>
+      </div>
+    </nav>
+  </div>
+  <p class="credit-line">Open Animate is an independent project, not affiliated with or endorsed by the Blender Foundation. Its interface follows Blender's, and parts of its code and many of its icons come from Blender, under the GPL and CC BY-SA 4.0. Blender is a trademark of the Blender Foundation.</p>
+</footer>
+</div>
+<dialog class="find" aria-label="Search the docs"><div class="in"><svg viewBox="0 0 18 18" fill="none" stroke="#9aa3b5" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12.2 12.2 16 16"/></svg><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off" spellcheck="false"><button type="button" aria-label="Close"><kbd>Esc</kbd></button></div><div class="hits" role="listbox" aria-label="Results"></div><div class="ft"><span><kbd>↑ ↓</kbd>Move</span><span><kbd>Enter</kbd>Open</span></div></dialog>
+</body>
+</html>

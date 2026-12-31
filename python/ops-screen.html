@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>oanim.ops.screen · Python docs · Open Animate</title>
+<meta name="description" content="Playing the animation, going to frames and switching workspaces.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Open Animate">
+<meta property="og:title" content="oanim.ops.screen · Python docs · Open Animate">
+<meta property="og:description" content="Playing the animation, going to frames and switching workspaces.">
+<meta property="og:url" content="https://openanimate.org/python/ops-screen.html">
+<meta property="og:image" content="https://openanimate.org/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0f131b">
+<link rel="icon" href="../favicon.ico" sizes="32x32">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<link rel="preload" href="../fonts/fredoka-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../css/site.css">
+<link rel="stylesheet" href="python.css">
+<script src="../js/site.js" defer></script>
+<script src="python.js" defer></script>
+</head>
+<body class="page-python">
+<a class="skip" href="#main">Skip to content</a>
+<div class="page">
+
+<header class="nav">
+  <a class="brand" href="../index.html" aria-label="Open Animate home"><img class="mark" src="../assets/logo-mark.svg" alt=""><img class="name" src="../assets/wordmark-small.svg" alt=""></a>
+  <button class="menu-button" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  <div class="nav-right">
+    <nav class="nav-links" aria-label="Main">
+      <a href="../index.html#features">Features</a>
+      <a href="../support.html">Support</a>
+      <a href="index.html" aria-current="page">Docs</a>
+      <a href="https://github.com/open-animate">GitHub</a>
+    </nav>
+    <div class="socials">
+      <a class="social" href="https://www.youtube.com/@openanimate" aria-label="YouTube"><img src="../assets/youtube.svg" alt=""></a>
+      <a class="social" href="https://www.tiktok.com/@openanimate" aria-label="TikTok"><img src="../assets/tiktok.svg" alt=""></a>
+      <a class="social" style="color:var(--discord)" data-needs="discord" data-link="discord" href="https://discord.gg/hTf7YXCNN" aria-label="Discord"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill-rule="evenodd" fill="currentColor" d="M19.6 5.3A16.6 16.6 0 0 0 15.5 4l-.5 1a15.4 15.4 0 0 0-6 0l-.5-1a16.6 16.6 0 0 0-4.1 1.3C1.8 9.2 1.1 13 1.4 16.8a16.7 16.7 0 0 0 5 2.5l1.1-1.7a10.8 10.8 0 0 1-1.7-.8l.4-.3a11.9 11.9 0 0 0 10.2 0l.4.3c-.5.3-1.1.6-1.7.8l1.1 1.7a16.6 16.6 0 0 0 5-2.5c.4-4.4-.7-8.2-2.9-11.5zM8.7 14.5c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2zm6.6 0c-1 0-1.8-.9-1.8-2s.8-2 1.8-2 1.8.9 1.8 2-.8 2-1.8 2z"/></svg></a>
+    </div>
+    <a class="btn btn-green btn-small" href="../releases.html">Download</a>
+  </div>
+</header>
+<div class="bar"><a class="title" href="index.html">Python docs</a><button class="search" type="button" data-search><svg viewBox="0 0 18 18" fill="none" stroke="#9aa3b5" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12.2 12.2 16 16"/></svg><span>Search the docs</span><kbd>Ctrl K</kbd></button><span class="version" title="For this version of Open Animate">Version 0.1</span></div>
+<main class="three" id="main"><details class="side" open><summary><span>screen</span><svg viewBox="0 0 12 12" fill="none" stroke="#9aa3b5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4l4 4 4-4"/></svg></summary><nav class="groups" aria-label="Python docs"><div class="grp"><div class="head">Guides</div><a href="first-script.html"><span>Run your first script</span></a><a href="operators.html"><span>Write an operator</span></a><a href="shortcuts.html"><span>Add a shortcut</span></a><a href="layers.html"><span>Make and animate layers</span></a><a href="drawings.html"><span>Edit drawings and shapes</span></a><a href="command-line.html"><span>Run without the window</span></a></div><div class="grp"><div class="head">Reference</div><a href="context.html"><span>oanim.context</span></a><a href="data.html"><span>oanim.data</span></a><a href="ops.html"><span>oanim.ops</span><span class=n>604</span></a><a class="sub" href="ops-anim.html"><span>anim</span><span class=n>111</span></a><a class="sub" href="ops-layer.html"><span>layer</span><span class=n>65</span></a><a class="sub" href="ops-armature.html"><span>armature</span><span class=n>99</span></a><a class="sub" href="ops-mesh.html"><span>mesh</span><span class=n>74</span></a><a class="sub" href="ops-raster.html"><span>raster</span><span class=n>38</span></a><a class="sub" href="ops-wm.html"><span>wm</span><span class=n>39</span></a><a class="sub" href="ops-view.html"><span>view</span><span class=n>20</span></a><a class="sub" href="ops-screen.html" aria-current="page"><span>screen</span><span class=n>15</span></a><a class="sub" href="ops-mask.html"><span>mask</span><span class=n>19</span></a><a class="sub" href="ops-brush.html"><span>brush</span><span class=n>19</span></a><a class="sub" href="ops-sculpt.html"><span>sculpt</span><span class=n>13</span></a><a class="sub" href="ops-draw.html"><span>draw</span><span class=n>7</span></a><a class="sub" href="ops-media.html"><span>media</span><span class=n>13</span></a><a class="sub" href="ops-gradient.html"><span>gradient</span><span class=n>8</span></a><a class="sub" href="ops-text.html"><span>text</span><span class=n>6</span></a><a class="sub" href="ops-weight.html"><span>weight</span><span class=n>8</span></a><a class="sub" href="ops-pose.html"><span>pose</span><span class=n>3</span></a><a class="sub" href="ops-poselib.html"><span>poselib</span><span class=n>10</span></a><a class="sub" href="ops-material.html"><span>material</span><span class=n>7</span></a><a class="sub" href="ops-object.html"><span>object</span><span class=n>7</span></a><a class="sub" href="ops-transform.html"><span>transform</span><span class=n>4</span></a><a class="sub" href="ops-guide.html"><span>guide</span><span class=n>7</span></a><a class="sub" href="ops-annotation.html"><span>annotation</span><span class=n>2</span></a><a class="sub" href="ops-render.html"><span>render</span><span class=n>2</span></a><a class="sub" href="ops-export.html"><span>export</span><span class=n>2</span></a><a class="sub" href="ops-ed.html"><span>ed</span><span class=n>2</span></a><a class="sub" href="ops-preferences.html"><span>preferences</span><span class=n>4</span></a><a href="types.html"><span>oanim.types</span></a><a href="utils.html"><span>oanim.utils</span></a><a href="keymap.html"><span>oanim.keymap</span></a><a href="assets.html"><span>oanim.assets</span></a><a href="media.html"><span>oanim.media</span></a></div><div class="grp"><div class="head">More</div><a href="blender.html"><span>Coming from Blender</span></a><a href="changes.html"><span>What changed in 0.1</span></a></div></nav></details><article class="art"><div class="crumb"><a href="index.html#reference">Reference</a><span>/</span><a href="ops.html">oanim.ops</a><span>/</span><b>screen</b></div><h1>Playback and frames operators</h1><p class="lead">Playing the animation, going to frames and switching workspaces.</p><label class="filter"><svg viewBox="0 0 18 18" fill="none" stroke="#9aa3b5" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12.2 12.2 16 16"/></svg><input type="search" placeholder="Filter this list" aria-label="Filter this list"><span class="n" data-n="# operators">15 operators</span></label><p class="empty" hidden>Nothing here matches. Ctrl K searches every page.</p><section class="art"><h2 id="playing-">Playing</h2><div class="op" id="animation_play" data-item="screen.animation_play animation play play the animation, or pause it. "><div class="sig"><a class="mono" href="#animation_play">oanim.ops.screen.<span class="f">animation_play</span>()</a></div><p>Play the animation, or pause it.</p></div><div class="op" id="animation_play_reverse" data-item="screen.animation_play_reverse animation play reverse play the animation backwards, or pause it. "><div class="sig"><a class="mono" href="#animation_play_reverse">oanim.ops.screen.<span class="f">animation_play_reverse</span>()</a></div><p>Play the animation backwards, or pause it.</p></div><div class="op" id="animation_play_path_range" data-item="screen.animation_play_path_range animation play path range loop the frames the motion paths cover, or pause. "><div class="sig"><a class="mono" href="#animation_play_path_range">oanim.ops.screen.<span class="f">animation_play_path_range</span>()</a></div><p>Loop the frames the motion paths cover, or pause.</p></div><div class="op" id="animation_cancel" data-item="screen.animation_cancel animation cancel stop playback and return to the frame it started from. "><div class="sig"><a class="mono" href="#animation_cancel">oanim.ops.screen.<span class="f">animation_cancel</span>()</a></div><p>Stop playback and return to the frame it started from.</p></div><div class="op" id="stepped_preview" data-item="screen.stepped_preview stepped preview play everything as step to judge the timing; keys don&#x27;t change. enable"><div class="sig"><a class="mono" href="#stepped_preview">oanim.ops.screen.<span class="f">stepped_preview</span>(enable=…)</a></div><p>Play everything as Step to judge the timing; keys don't change.</p><div class="args"><div><code>enable</code><span class="ty">bool</span><span>On or off. Without it, the other way from now.</span></div></div></div></section>
+<section class="art"><h2 id="going-to-frames-">Going to frames</h2><div class="op" id="frame_setup_toggle" data-item="screen.frame_setup_toggle frame setup toggle go to the setup frame (0), or back to the frame you came from (tab). "><div class="sig"><a class="mono" href="#frame_setup_toggle">oanim.ops.screen.<span class="f">frame_setup_toggle</span>()</a></div><p>Go to the setup frame (0), or back to the frame you came from (Tab).</p></div><div class="op" id="frame_jump_start" data-item="screen.frame_jump_start frame jump start jump to the first frame of the range. "><div class="sig"><a class="mono" href="#frame_jump_start">oanim.ops.screen.<span class="f">frame_jump_start</span>()</a></div><p>Jump to the first frame of the range.</p></div><div class="op" id="frame_jump_end" data-item="screen.frame_jump_end frame jump end jump to the last frame of the range. "><div class="sig"><a class="mono" href="#frame_jump_end">oanim.ops.screen.<span class="f">frame_jump_end</span>()</a></div><p>Jump to the last frame of the range.</p></div><div class="op" id="frame_offset_forward" data-item="screen.frame_offset_forward frame offset forward go forward one frame. "><div class="sig"><a class="mono" href="#frame_offset_forward">oanim.ops.screen.<span class="f">frame_offset_forward</span>()</a></div><p>Go forward one frame.</p></div><div class="op" id="frame_offset_backward" data-item="screen.frame_offset_backward frame offset backward go back one frame. "><div class="sig"><a class="mono" href="#frame_offset_backward">oanim.ops.screen.<span class="f">frame_offset_backward</span>()</a></div><p>Go back one frame.</p></div><div class="op" id="keyframe_jump_next" data-item="screen.keyframe_jump_next keyframe jump next jump to the next keyframe of the active and selected layers. "><div class="sig"><a class="mono" href="#keyframe_jump_next">oanim.ops.screen.<span class="f">keyframe_jump_next</span>()</a></div><p>Jump to the next keyframe of the active and selected layers.</p></div><div class="op" id="keyframe_jump_prev" data-item="screen.keyframe_jump_prev keyframe jump prev jump to the previous keyframe of the active and selected layers. "><div class="sig"><a class="mono" href="#keyframe_jump_prev">oanim.ops.screen.<span class="f">keyframe_jump_prev</span>()</a></div><p>Jump to the previous keyframe of the active and selected layers.</p></div></section>
+<section class="art"><h2 id="the-window-">The window</h2><div class="op" id="workspace_cycle_next" data-item="screen.workspace_cycle_next workspace cycle next switch to the next workspace tab. "><div class="sig"><a class="mono" href="#workspace_cycle_next">oanim.ops.screen.<span class="f">workspace_cycle_next</span>()</a></div><p>Switch to the next workspace tab.</p></div><div class="op" id="workspace_cycle_prev" data-item="screen.workspace_cycle_prev workspace cycle prev switch to the previous workspace tab. "><div class="sig"><a class="mono" href="#workspace_cycle_prev">oanim.ops.screen.<span class="f">workspace_cycle_prev</span>()</a></div><p>Switch to the previous workspace tab.</p></div><div class="op" id="redo_last" data-item="screen.redo_last redo last open or fold the last action&#x27;s options (f9). "><div class="sig"><a class="mono" href="#redo_last">oanim.ops.screen.<span class="f">redo_last</span>()</a></div><p>Open or fold the last action's options (F9).</p></div></section></article><nav class="toc" aria-label="On this page"><div class="head">On this page</div><a href="#playing-">Playing</a><a href="#going-to-frames-">Going to frames</a><a href="#the-window-">The window</a></nav></main>
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-brand">
+      <a class="brand" href="../index.html"><img class="mark" src="../assets/logo-mark.svg" alt=""><img class="name" src="../assets/wordmark-small.svg" alt="Open Animate"></a>
+      <p class="tagline">Free and open source  ·  Made for artists</p>
+    </div>
+    <nav class="footer-cols" aria-label="Footer">
+      <div><p class="footer-head">Get it</p>
+        <a href="../index.html#download">Download</a>
+        <a href="../releases.html">Releases</a>
+      </div>
+      <div><p class="footer-head">Help</p>
+        <a href="index.html">Docs</a>
+        <a href="../support.html">Support</a>
+      </div>
+      <div><p class="footer-head">Community</p>
+        <a data-needs="discord" data-link="discord" href="https://discord.gg/hTf7YXCNN">Discord</a>
+        <a href="https://www.youtube.com/@openanimate">YouTube</a>
+        <a href="https://www.tiktok.com/@openanimate">TikTok</a>
+        <a href="https://github.com/open-animate">GitHub</a>
+      </div>
+      <div><p class="footer-head">About</p>
+        <a href="../privacy.html">Privacy</a>
+        <a href="../credits.html">Credits</a>
+      </div>
+    </nav>
+  </div>
+  <p class="credit-line">Open Animate is an independent project, not affiliated with or endorsed by the Blender Foundation. Its interface follows Blender's, and parts of its code and many of its icons come from Blender, under the GPL and CC BY-SA 4.0. Blender is a trademark of the Blender Foundation.</p>
+</footer>
+</div>
+<dialog class="find" aria-label="Search the docs"><div class="in"><svg viewBox="0 0 18 18" fill="none" stroke="#9aa3b5" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="8" cy="8" r="5.5"/><path d="M12.2 12.2 16 16"/></svg><input type="search" placeholder="Search the docs" aria-label="Search the docs" autocomplete="off" spellcheck="false"><button type="button" aria-label="Close"><kbd>Esc</kbd></button></div><div class="hits" role="listbox" aria-label="Results"></div><div class="ft"><span><kbd>↑ ↓</kbd>Move</span><span><kbd>Enter</kbd>Open</span></div></dialog>
+</body>
+</html>
